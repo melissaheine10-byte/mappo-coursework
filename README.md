@@ -1,5 +1,47 @@
 # MAPPO
 
+## Coursework setup check
+
+This coursework starts from [the authors’ MAPPO repository](https://github.com/marlbenchmark/on-policy) at commit [`de66d7a4b23fac2513f56f96f73b3f5cb96695ac`](https://github.com/marlbenchmark/on-policy/commit/de66d7a4b23fac2513f56f96f73b3f5cb96695ac). The upstream code is provided under the [MIT licence](LICENSE).
+
+Source paper — Chao Yu, Akash Velu, Eugene Vinitsky, Jiaxuan Gao, Yu Wang, Alexandre Bayen, and Yi Wu. [The Surprising Effectiveness of PPO in Cooperative Multi-Agent Games](https://papers.neurips.cc/paper_files/paper/2022/hash/9c1535a02f0ce079433344e14d910597-Abstract-Datasets_and_Benchmarks.html). NeurIPS 2022, Datasets and Benchmarks Track.
+
+### Environment
+
+Run the following from the repository root. The tested environment used Python 3.10.22 on macOS 14.5 (`x86_64`) with CPU execution. The [coursework dependency list](requirements-coursework.txt) records the installed package versions. The upstream `absl-py==0.9.0` fails to build on Python 3.10, so this environment uses `absl-py==2.1.0`.
+
+```bash
+conda create --yes --override-channels -c conda-forge \
+  --prefix ../.mappo-conda-envs/mappo-coursework python=3.10.22 pip
+../.mappo-conda-envs/mappo-coursework/bin/python -m pip install -r requirements-coursework.txt
+../.mappo-conda-envs/mappo-coursework/bin/python -m pip install -e .
+../.mappo-conda-envs/mappo-coursework/bin/python -m pip check
+```
+
+### Simple Spread
+
+The command uses the authors’ training entry point with three agents, three landmarks, and seed 1. In the upstream argument parser, `--cuda` selects CPU and `--use_wandb` selects local TensorBoard logging.
+
+```bash
+set -o pipefail
+/usr/bin/time -p ../.mappo-conda-envs/mappo-coursework/bin/python -u onpolicy/scripts/train/train_mpe.py \
+  --env_name MPE --scenario_name simple_spread \
+  --algorithm_name rmappo --experiment_name spread-smoke \
+  --num_agents 3 --num_landmarks 3 --seed 1 \
+  --n_rollout_threads 1 --n_training_threads 1 \
+  --episode_length 25 --num_env_steps 25 \
+  --num_mini_batch 1 --ppo_epoch 10 --use_ReLU \
+  --gain 0.01 --lr 7e-4 --critic_lr 7e-4 \
+  --log_interval 1 --cuda --use_wandb \
+  2>&1 | tee spread-smoke.log
+```
+
+The 19 November 2026 setup check exited successfully after 25 of 25 environment steps and one rollout-and-update cycle. The runner logged `average episode rewards is -159.88256931304932`. End-to-end wall time was 89.61 seconds, including Matplotlib’s first-run font-cache build. The raw console log is `spread-smoke.log`. Local TensorBoard logs and `actor.pt` and `critic.pt` are under `onpolicy/scripts/results/MPE/simple_spread/rmappo/spread-smoke/run1/`. Later launches use incremented run directories.
+
+The first run establishes that training and checkpointing work. The Figure 1 reproduction requires a longer experiment with repeated seeds.
+
+OpenAI Codex assisted with literature screening, setup, and running this check. The GitHub connector in Codex was used to inspect upstream code during planning.
+
 ## New Update！！！We support SMAC V2 now～
 
 Chao Yu*, Akash Velu*, Eugene Vinitsky, Jiaxuan Gao, Yu Wang, Alexandre Bayen, and Yi Wu. 
