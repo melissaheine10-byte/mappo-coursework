@@ -40,7 +40,7 @@ The 19 November 2026 setup check exited successfully after 25 of 25 environment 
 
 The first run establishes that training and checkpointing work. The Figure 1 reproduction requires a longer experiment with repeated seeds.
 
-OpenAI Codex assisted with literature screening, setup, and running this check. The GitHub connector in Codex was used to inspect upstream code during planning.
+OpenAI Codex assisted with literature screening. The GitHub connector in Codex was used to inspect upstream code during planning.
 
 ## New Update！！！We support SMAC V2 now～
 
