@@ -1,0 +1,36 @@
+# Coursework work log
+
+## 2026-11-19 — Simple Spread setup check
+
+The coursework README reports a CPU run on macOS 14.5 (x86_64) with Python 3.10.22 and the versions in `requirements-coursework.txt`. The README’s `spread-smoke` command ran recurrent MAPPO with three agents, three landmarks, and seed 1. It completed 25/25 environment steps and one rollout-and-update cycle, with average episode reward `-159.88256931304932`. Wall time was 89.61 s, including the first Matplotlib font-cache build. The README identifies `spread-smoke.log` as the console log and `onpolicy/scripts/results/MPE/simple_spread/rmappo/spread-smoke/run1/` as the location of local TensorBoard logs and actor and critic checkpoints.
+
+## 2026-12-09 — Simple Spread CPU repeat
+
+Ran from `/workspace/mappo-coursework` on branch `coursework`, commit `d08b081fd7f8f1f3de55d6716dff2e730b99276f`. The host was Debian GNU/Linux 13 (x86_64). An initial shell script inherited CRLF line endings from the README, causing an invalid `pipefail` option and command-not-found errors for the option lines. After converting to LF, the command with the default Python 3.12.14 stopped at line 4 of the entry point with `ModuleNotFoundError: No module named 'wandb'`.
+
+Created a Python 3.10.22 virtual environment and installed the coursework pins with the CPU build of PyTorch (2.2.2+cpu).
+
+```bash
+UV_CACHE_DIR=/workspace/work/cache UV_PYTHON_INSTALL_DIR=/workspace/work/python uv venv --python 3.10 ../work/venv
+UV_CACHE_DIR=/workspace/work/cache uv pip install --python ../work/venv/bin/python -r requirements-coursework.txt --torch-backend cpu
+```
+
+Exact training command, using Bash's built-in timer and the checkout on the Python import path:
+
+```bash
+set -o pipefail
+{ time -p env MPLCONFIGDIR=/workspace/work/matplotlib PYTHONPATH=. ../work/venv/bin/python -u onpolicy/scripts/train/train_mpe.py \
+  --env_name MPE --scenario_name simple_spread \
+  --algorithm_name rmappo --experiment_name spread-smoke \
+  --num_agents 3 --num_landmarks 3 --seed 1 \
+  --n_rollout_threads 1 --n_training_threads 1 \
+  --episode_length 25 --num_env_steps 25 \
+  --num_mini_batch 1 --ppo_epoch 10 --use_ReLU \
+  --gain 0.01 --lr 7e-4 --critic_lr 7e-4 \
+  --log_interval 1 --cuda --use_wandb
+} 2>&1 | tee ../work/spread-smoke.log
+```
+
+Exit status 0. The runner selected CPU, completed one rollout and PPO update at 25/25 steps, and reported average episode reward `-159.88256931304932`, matching November. Wall time was 15.53 s. Fontconfig repeatedly printed `Fontconfig error: No writable cache directories` during startup. The console log is `../work/spread-smoke.log`.
+
+Verified TensorBoard event files, `logs/summary.json`, and nonempty `models/actor.pt` and `models/critic.pt` under `onpolicy/scripts/results/MPE/simple_spread/rmappo/spread-smoke/run1/`. This exercises environment stepping, the recurrent policy and critic update, local metric logging, and checkpoint writing. The session ended at the requested 25 steps.
