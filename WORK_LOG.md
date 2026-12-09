@@ -34,3 +34,40 @@ set -o pipefail
 Exit status 0. The runner selected CPU, completed one rollout and PPO update at 25/25 steps, and reported average episode reward `-159.88256931304932`, matching November. Wall time was 15.53 s. Fontconfig repeatedly printed `Fontconfig error: No writable cache directories` during startup. The console log is `../work/spread-smoke.log`.
 
 Verified TensorBoard event files, `logs/summary.json`, and nonempty `models/actor.pt` and `models/critic.pt` under `onpolicy/scripts/results/MPE/simple_spread/rmappo/spread-smoke/run1/`. This exercises environment stepping, the recurrent policy and critic update, local metric logging, and checkpoint writing. The session ended at the requested 25 steps.
+
+## 2026-12-09 — Interpreting the Simple Spread baseline
+
+Reviewed the archived coursework brief, the upstream spread launcher, scenario reward, environment wrapper and runner. The launcher requests 20 million environment steps and 128 rollout workers (3,200 transitions per update). The setup check used 25 transitions per update. Both the total budget and the update batch size matter when designing a scaled reproduction.
+
+Tested a hand-constructed state using the same Debian CPU environment and Python 3.10.22: `MPLCONFIGDIR=/workspace/work/matplotlib PYTHONPATH=. ../work/venv/bin/python ../work/reward_check.py`. Placed each agent exactly on its own landmark at x = 0, 0.5, 1 and y = 0. All three scenario rewards were -1 because the collision loop includes the agent itself. The wrapper sums these rewards, so the best possible team step reward is -3 and the upper bound on the 25-step training return is -75. The first diagnostic attempt omitted episode_length and raised AttributeError; passing 25 fixed it. Used a writable Matplotlib cache on retry. No training launched.
+
+Proposed next milestone: align the published Figure 1 Spread reward definition with this runner and design a reduced-budget baseline with several seeds. Keep the upstream reward for comparability. Record final landmark coverage and collisions between distinct agents separately from return. Choose an update batch and total budget before training.
+
+## 2026-12-09 — Reduced-scale recurrent MAPPO baseline
+
+**Question.** How does three-agent Simple Spread performance change over the first 20,000 environment steps? Compare each trained actor with its seeded, untrained initialization on identical held-out initial layouts.
+
+**Published target.** Yu et al. (2022), Figure 1, Spread panel, plots Episode Rewards versus Timesteps through 20 million steps; section 4.2 reports ten seeds. The training runner logs mean buffer reward times 25 against cumulative joint environment steps. Each joint step counts once, and each agent receives the summed team reward. This matches the quantities at the axis-label level. The paper does not specify Figure 1's exact action-selection or smoothing procedure there. Use the training curve for comparison and label held-out deterministic evaluation separately. [Paper, Figure 1](https://papers.neurips.cc/paper_files/paper/2022/file/9c1535a02f0ce079433344e14d910597-Paper-Datasets_and_Benchmarks.pdf)
+
+**Budget.** Starting code 2d3c62b; Debian 13 x86_64, Python 3.10.22, torch 2.2.2+cpu, Intel Xeon Platinum 8370C, two CPU cores of quota. Seeds 1, 2 and 3 each receive 100 PPO updates with 8 parallel rollouts × 25 steps (200 transitions/update), 10 PPO epochs and one minibatch. The upstream launcher uses 3,200 transitions/update and 20 million steps. Reducing the worker count fits the CPU quota and changes gradient batch size. We chose 100 updates per seed to measure early learning within an interactive session.
+
+**Commands.** From the repository root, with a fresh experiment name for each training seed (the paths below correspond to the first launch):
+
+```bash
+source ../work/venv/bin/activate
+export MPLCONFIGDIR=/workspace/work/matplotlib OPENBLAS_NUM_THREADS=1 PYTHONPATH=.
+bash experiments/spread-baseline/train.sh > ../work/spread-20k.log 2>&1
+for seed in 1 2 3; do
+  run="onpolicy/scripts/results/MPE/simple_spread/rmappo/spread-20k-seed-$seed/run1"
+  python experiments/spread-baseline/evaluate.py "$seed" "$run/models/actor.pt" > "experiments/spread-baseline/eval-seed-$seed.csv"
+done
+python experiments/spread-baseline/summarize.py
+```
+
+**Evaluation.** For each seed, select the most probable action at each step, once with the seeded initial actor and once with the final checkpoint, on the same 32 layouts (90001–90032). Record team return per episode, the number of landmarks with an agent within distance 0.1 at the final step (out of three), and the total unordered overlapping agent pairs across the 25 steps. Sustained overlap counts once per pair per step. Aggregate episodes within training seed before comparing seeds. Training uses sampled actions and different layouts, so its logged reward can differ from held-out return.
+
+**Outcome.** All three seeds reached 20,000/20,000 steps and produced final checkpoints. Verified 100 training points per seed and 192 evaluation episodes. No training or evaluation errors. First versus last ten-update training mean returns were -202.68 to -185.08 (seed 1), -202.98 to -179.85 (2), and -216.54 to -188.28 (3). Held-out return averaged -297.82 before and -200.28 after training; final seed means were -211.21, -202.64 and -187.00 (sample SD 12.28). Final-step coverage rose from 0.021 to 0.104 of three landmarks; distinct pair overlaps per episode rose from 1.021 to 2.531. Returns improved on all seeds, but endpoint coverage remained low. This supports early learning at the reduced budget; the experiment covers only 0.1% of Figure 1's horizon. Episode-level CSVs, per-update returns and training.png are under experiments/spread-baseline/.
+
+## 2026-12-09 — Archive coursework outputs on GitHub
+
+Prepared the three-seed baseline and December smoke check for repository storage. The console logs and scripts are in `experiments/`. TensorBoard events, scalar summaries and actor/critic checkpoints are in the original run directories under `onpolicy/scripts/results/MPE/simple_spread/rmappo/`. Updated `AGENTS.md` to require committing, pushing and verifying coursework files after each session.
