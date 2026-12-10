@@ -1,0 +1,409 @@
+u are choosing to use rmappo, we set use_recurrent_policy to be True
+choose to use cpu...
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 0/100 episodes, total num timesteps 200/20000, FPS 328.
+
+average episode rewards is -225.1728057861328
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 1/100 episodes, total num timesteps 400/20000, FPS 354.
+
+average episode rewards is -198.68216514587402
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 2/100 episodes, total num timesteps 600/20000, FPS 328.
+
+average episode rewards is -211.70239448547363
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 3/100 episodes, total num timesteps 800/20000, FPS 328.
+
+average episode rewards is -222.42431640625
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 4/100 episodes, total num timesteps 1000/20000, FPS 335.
+
+average episode rewards is -233.57930183410645
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 5/100 episodes, total num timesteps 1200/20000, FPS 339.
+
+average episode rewards is -235.19561290740967
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 6/100 episodes, total num timesteps 1400/20000, FPS 339.
+
+average episode rewards is -223.33519458770752
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 7/100 episodes, total num timesteps 1600/20000, FPS 336.
+
+average episode rewards is -220.3455924987793
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 8/100 episodes, total num timesteps 1800/20000, FPS 340.
+
+average episode rewards is -196.70538902282715
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 9/100 episodes, total num timesteps 2000/20000, FPS 342.
+
+average episode rewards is -211.6438865661621
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 10/100 episodes, total num timesteps 2200/20000, FPS 347.
+
+average episode rewards is -247.05002307891846
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 11/100 episodes, total num timesteps 2400/20000, FPS 351.
+
+average episode rewards is -196.31661176681519
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 12/100 episodes, total num timesteps 2600/20000, FPS 351.
+
+average episode rewards is -203.0346155166626
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 13/100 episodes, total num timesteps 2800/20000, FPS 354.
+
+average episode rewards is -197.7429986000061
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 14/100 episodes, total num timesteps 3000/20000, FPS 358.
+
+average episode rewards is -228.26383113861084
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 15/100 episodes, total num timesteps 3200/20000, FPS 355.
+
+average episode rewards is -218.2610034942627
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 16/100 episodes, total num timesteps 3400/20000, FPS 353.
+
+average episode rewards is -184.9219560623169
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 17/100 episodes, total num timesteps 3600/20000, FPS 359.
+
+average episode rewards is -198.21419715881348
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 18/100 episodes, total num timesteps 3800/20000, FPS 364.
+
+average episode rewards is -205.19506931304932
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 19/100 episodes, total num timesteps 4000/20000, FPS 368.
+
+average episode rewards is -200.8070468902588
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 20/100 episodes, total num timesteps 4200/20000, FPS 374.
+
+average episode rewards is -191.42223596572876
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 21/100 episodes, total num timesteps 4400/20000, FPS 378.
+
+average episode rewards is -201.33357048034668
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 22/100 episodes, total num timesteps 4600/20000, FPS 381.
+
+average episode rewards is -190.049946308136
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 23/100 episodes, total num timesteps 4800/20000, FPS 384.
+
+average episode rewards is -190.14811515808105
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 24/100 episodes, total num timesteps 5000/20000, FPS 385.
+
+average episode rewards is -188.94429206848145
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 25/100 episodes, total num timesteps 5200/20000, FPS 379.
+
+average episode rewards is -210.4663610458374
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 26/100 episodes, total num timesteps 5400/20000, FPS 379.
+
+average episode rewards is -199.92839097976685
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 27/100 episodes, total num timesteps 5600/20000, FPS 379.
+
+average episode rewards is -197.85603284835815
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 28/100 episodes, total num timesteps 5800/20000, FPS 378.
+
+average episode rewards is -202.43127346038818
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 29/100 episodes, total num timesteps 6000/20000, FPS 380.
+
+average episode rewards is -206.43887519836426
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 30/100 episodes, total num timesteps 6200/20000, FPS 382.
+
+average episode rewards is -201.64415836334229
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 31/100 episodes, total num timesteps 6400/20000, FPS 382.
+
+average episode rewards is -203.00137996673584
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 32/100 episodes, total num timesteps 6600/20000, FPS 383.
+
+average episode rewards is -179.5912265777588
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 33/100 episodes, total num timesteps 6800/20000, FPS 378.
+
+average episode rewards is -175.07885694503784
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 34/100 episodes, total num timesteps 7000/20000, FPS 377.
+
+average episode rewards is -215.64066410064697
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 35/100 episodes, total num timesteps 7200/20000, FPS 376.
+
+average episode rewards is -201.32262706756592
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 36/100 episodes, total num timesteps 7400/20000, FPS 375.
+
+average episode rewards is -192.22296476364136
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 37/100 episodes, total num timesteps 7600/20000, FPS 374.
+
+average episode rewards is -201.8167018890381
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 38/100 episodes, total num timesteps 7800/20000, FPS 372.
+
+average episode rewards is -199.4818091392517
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 39/100 episodes, total num timesteps 8000/20000, FPS 370.
+
+average episode rewards is -193.78641843795776
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 40/100 episodes, total num timesteps 8200/20000, FPS 370.
+
+average episode rewards is -183.50999355316162
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 41/100 episodes, total num timesteps 8400/20000, FPS 369.
+
+average episode rewards is -216.3959264755249
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 42/100 episodes, total num timesteps 8600/20000, FPS 370.
+
+average episode rewards is -210.4940891265869
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 43/100 episodes, total num timesteps 8800/20000, FPS 372.
+
+average episode rewards is -191.77286624908447
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 44/100 episodes, total num timesteps 9000/20000, FPS 373.
+
+average episode rewards is -195.037841796875
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 45/100 episodes, total num timesteps 9200/20000, FPS 375.
+
+average episode rewards is -204.89416122436523
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 46/100 episodes, total num timesteps 9400/20000, FPS 375.
+
+average episode rewards is -194.39499378204346
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 47/100 episodes, total num timesteps 9600/20000, FPS 377.
+
+average episode rewards is -191.90213680267334
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 48/100 episodes, total num timesteps 9800/20000, FPS 377.
+
+average episode rewards is -198.57186079025269
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 49/100 episodes, total num timesteps 10000/20000, FPS 377.
+
+average episode rewards is -194.63942050933838
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 50/100 episodes, total num timesteps 10200/20000, FPS 377.
+
+average episode rewards is -197.6402997970581
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 51/100 episodes, total num timesteps 10400/20000, FPS 375.
+
+average episode rewards is -198.9610195159912
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 52/100 episodes, total num timesteps 10600/20000, FPS 373.
+
+average episode rewards is -188.28898668289185
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 53/100 episodes, total num timesteps 10800/20000, FPS 370.
+
+average episode rewards is -177.899169921875
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 54/100 episodes, total num timesteps 11000/20000, FPS 368.
+
+average episode rewards is -169.02449131011963
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 55/100 episodes, total num timesteps 11200/20000, FPS 361.
+
+average episode rewards is -193.68919134140015
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 56/100 episodes, total num timesteps 11400/20000, FPS 360.
+
+average episode rewards is -190.8711314201355
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 57/100 episodes, total num timesteps 11600/20000, FPS 356.
+
+average episode rewards is -202.57501602172852
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 58/100 episodes, total num timesteps 11800/20000, FPS 355.
+
+average episode rewards is -180.57633638381958
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 59/100 episodes, total num timesteps 12000/20000, FPS 353.
+
+average episode rewards is -193.16589832305908
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 60/100 episodes, total num timesteps 12200/20000, FPS 348.
+
+average episode rewards is -177.77851819992065
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 61/100 episodes, total num timesteps 12400/20000, FPS 343.
+
+average episode rewards is -171.38586044311523
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 62/100 episodes, total num timesteps 12600/20000, FPS 341.
+
+average episode rewards is -195.37837505340576
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 63/100 episodes, total num timesteps 12800/20000, FPS 339.
+
+average episode rewards is -182.40423202514648
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 64/100 episodes, total num timesteps 13000/20000, FPS 338.
+
+average episode rewards is -200.20763874053955
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 65/100 episodes, total num timesteps 13200/20000, FPS 334.
+
+average episode rewards is -212.35156059265137
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 66/100 episodes, total num timesteps 13400/20000, FPS 330.
+
+average episode rewards is -183.1903100013733
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 67/100 episodes, total num timesteps 13600/20000, FPS 326.
+
+average episode rewards is -190.49057960510254
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 68/100 episodes, total num timesteps 13800/20000, FPS 324.
+
+average episode rewards is -187.2430443763733
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 69/100 episodes, total num timesteps 14000/20000, FPS 319.
+
+average episode rewards is -191.29337072372437
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 70/100 episodes, total num timesteps 14200/20000, FPS 314.
+
+average episode rewards is -189.38586711883545
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 71/100 episodes, total num timesteps 14400/20000, FPS 313.
+
+average episode rewards is -201.07519626617432
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 72/100 episodes, total num timesteps 14600/20000, FPS 312.
+
+average episode rewards is -177.75870561599731
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 73/100 episodes, total num timesteps 14800/20000, FPS 310.
+
+average episode rewards is -190.89231491088867
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 74/100 episodes, total num timesteps 15000/20000, FPS 310.
+
+average episode rewards is -191.2221908569336
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 75/100 episodes, total num timesteps 15200/20000, FPS 308.
+
+average episode rewards is -178.84598970413208
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 76/100 episodes, total num timesteps 15400/20000, FPS 308.
+
+average episode rewards is -205.28926849365234
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 77/100 episodes, total num timesteps 15600/20000, FPS 307.
+
+average episode rewards is -215.01712799072266
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 78/100 episodes, total num timesteps 15800/20000, FPS 307.
+
+average episode rewards is -184.71956253051758
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 79/100 episodes, total num timesteps 16000/20000, FPS 306.
+
+average episode rewards is -209.6562385559082
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 80/100 episodes, total num timesteps 16200/20000, FPS 305.
+
+average episode rewards is -171.849524974823
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 81/100 episodes, total num timesteps 16400/20000, FPS 304.
+
+average episode rewards is -188.3872628211975
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 82/100 episodes, total num timesteps 16600/20000, FPS 302.
+
+average episode rewards is -203.8782835006714
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 83/100 episodes, total num timesteps 16800/20000, FPS 302.
+
+average episode rewards is -204.2896032333374
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 84/100 episodes, total num timesteps 17000/20000, FPS 301.
+
+average episode rewards is -168.15688610076904
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 85/100 episodes, total num timesteps 17200/20000, FPS 300.
+
+average episode rewards is -196.61169052124023
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 86/100 episodes, total num timesteps 17400/20000, FPS 300.
+
+average episode rewards is -187.48425245285034
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 87/100 episodes, total num timesteps 17600/20000, FPS 300.
+
+average episode rewards is -193.02583932876587
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 88/100 episodes, total num timesteps 17800/20000, FPS 299.
+
+average episode rewards is -193.15340518951416
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 89/100 episodes, total num timesteps 18000/20000, FPS 299.
+
+average episode rewards is -168.73984336853027
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 90/100 episodes, total num timesteps 18200/20000, FPS 299.
+
+average episode rewards is -188.59915733337402
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 91/100 episodes, total num timesteps 18400/20000, FPS 299.
+
+average episode rewards is -185.17476320266724
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 92/100 episodes, total num timesteps 18600/20000, FPS 299.
+
+average episode rewards is -201.89919471740723
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 93/100 episodes, total num timesteps 18800/20000, FPS 299.
+
+average episode rewards is -202.0308256149292
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 94/100 episodes, total num timesteps 19000/20000, FPS 299.
+
+average episode rewards is -197.91455268859863
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 95/100 episodes, total num timesteps 19200/20000, FPS 299.
+
+average episode rewards is -202.70264148712158
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 96/100 episodes, total num timesteps 19400/20000, FPS 299.
+
+average episode rewards is -197.97582626342773
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 97/100 episodes, total num timesteps 19600/20000, FPS 299.
+
+average episode rewards is -186.2363338470459
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 98/100 episodes, total num timesteps 19800/20000, FPS 298.
+
+average episode rewards is -184.2814564704895
+
+ Scenario simple_spread Algo rmappo Exp shaped-20k-seed-10 updates 99/100 episodes, total num timesteps 20000/20000, FPS 298.
+
+average episode rewards is -191.63460731506348
+
+real	1m18.254s
+user	1m39.765s
+sys	0m7.085s
