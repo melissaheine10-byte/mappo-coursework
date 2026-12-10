@@ -81,3 +81,7 @@ Seed 1/2/3 had 59/70/72 active steps out of 800 each, where active means at leas
 ## 2026-12-10 — Coursework decisions and write-up guidance
 
 Reviewed the uploaded BIOE70077 version 1.0 brief using pdftotext and checked the decision record against the README, work log, baseline measurements and experiment plan. Added COURSEWORK_GUIDE.md and linked it from AGENTS.md. This documentation session ran no experiments.
+
+## 2026-12-10 — Design readiness review
+
+Compared the screenshot checklist with EXPERIMENT_PLAN.md and the final 20,000-step entries in experiments/spread-baseline/spread-20k.log. Added a run-count and runtime estimate and extended the prospective comparison to five paired seeds before observing shaped results. The main experiment remains pending.

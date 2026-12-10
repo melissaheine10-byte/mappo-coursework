@@ -37,3 +37,5 @@ For §10, submit `FirstName_LastName.pdf` and `FirstName_LastName_supplementary.
 ## How to record the next decision
 
 Before changing a metric, budget, seed set or hypothesis, append a dated entry naming the choice, the evidence available at the time, the alternative considered, why the difference matters, the relevant brief section and the result that would change the conclusion. Record deviations from the prospective protocol and keep exploratory follow-ups identifiable. For the current study, the highest-priority gaps are the shaping correctness checks, the matched comparison, seed-level uncertainty and the clean-checkout reproduction audit.
+
+**10 December design review.** The original three-seed budget was a pilot choice. The measured throughput supports five paired seeds for the main comparison. The dated amendment in [the experiment plan](EXPERIMENT_PLAN.md) records the estimate and preserves the original design history. The contribution is the controlled test of assignment-aware feedback; code changes and plots are supporting materials. Verify the implemented reward path and parity of the two conditions before interpreting results.
