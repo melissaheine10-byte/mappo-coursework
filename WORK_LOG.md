@@ -77,3 +77,7 @@ Prepared the three-seed baseline and December smoke check for repository storage
 Ran `PYTHONPATH=. MPLCONFIGDIR=/workspace/work/matplotlib ../work/venv/bin/python experiments/spread-baseline/replay.py` with the existing Python 3.10.22 CPU environment. Replayed the three final actors on layouts 90001–90032. All 96 returns matched the archive within 1e-7, and the archived coverage and collision counts matched exactly. The run exited successfully. Saved all 2,400 post-action measurements in replay.csv.
 
 Seed 1/2/3 had 59/70/72 active steps out of 800 each, where active means at least one agent–landmark distance below 0.1. Across seeds, 45/96 episodes ever activated. Mean final matched landmark counts were 0.125/0.094/0.094. Minimum summed matching distances at the final step averaged 2.178/2.841/1.800. No step achieved full coverage. Proceed to a controlled test of continuous matching-distance shaping as specified in EXPERIMENT_PLAN.md. No training was launched.
+
+## 2026-12-10 — Coursework decisions and write-up guidance
+
+Reviewed the uploaded BIOE70077 version 1.0 brief using pdftotext and checked the decision record against the README, work log, baseline measurements and experiment plan. Added COURSEWORK_GUIDE.md and linked it from AGENTS.md. This documentation session ran no experiments.
