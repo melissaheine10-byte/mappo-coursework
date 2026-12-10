@@ -168,3 +168,16 @@ year={2022}
 }
 ```
 
+
+## Coursework results and reproduction
+
+In the pinned Python environment described above, run from the repository root. The ten archived final checkpoints allow the primary table and figure to be regenerated directly.
+
+```bash
+export PYTHONPATH=. OPENBLAS_NUM_THREADS=1
+python experiments/spread-shaping/compare.py
+python experiments/spread-shaping/plot.py
+python experiments/spread-shaping/random_reference.py
+```
+
+The outputs under `experiments/spread-shaping/` include per-episode records, seed means, paired differences, paired-coverage.pdf and uniform-random.csv. The latter uses five independent action draws per layout across 64 layouts; each agent samples uniformly among its five actions at every step. The training scripts and logs record the exact flags and per-run timings. See [scientific interpretation](COURSEWORK_GUIDE.md) and [the matched protocol](EXPERIMENT_PLAN.md).
