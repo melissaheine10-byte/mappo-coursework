@@ -15,7 +15,7 @@ from onpolicy.scripts.train.train_mpe import parse_args
 
 
 @torch.inference_mode()
-def evaluate(actor, env, args, layout):
+def evaluate(actor, env, args, layout, observe=None):
     env.seed(layout)
     obs = np.asarray(env.reset())
     hidden = np.zeros((env.n, args.recurrent_N, args.hidden_size), dtype=np.float32)
@@ -27,6 +27,8 @@ def evaluate(actor, env, args, layout):
         joint_action = np.eye(env.action_space[0].n)[actions.flatten().numpy()]
         observations, rewards, _, _ = env.step(joint_action)
         obs = np.asarray(observations)
+        if observe is not None:
+            observe(env.world)
         episode_return += rewards[0][0]  # All agents receive the same team reward.
         for a, b in itertools.combinations(env.world.agents, 2):
             collisions += int(np.linalg.norm(a.state.p_pos - b.state.p_pos) < a.size + b.size)
