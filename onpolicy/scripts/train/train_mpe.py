@@ -17,7 +17,7 @@ def make_train_env(all_args):
     def get_env_fn(rank):
         def init_env():
             if all_args.env_name == "MPE":
-                env = MPEEnv(all_args)
+                env = MPEEnv(all_args, matching_shaping=all_args.matching_shaping)
             else:
                 print("Can not support the " +
                       all_args.env_name + "environment.")
@@ -52,6 +52,7 @@ def make_eval_env(all_args):
 def parse_args(args, parser):
     parser.add_argument('--scenario_name', type=str,
                         default='simple_spread', help="Which scenario to run on")
+    parser.add_argument("--matching_shaping", action="store_true", help="Shape training rewards in three-agent Simple Spread")
     parser.add_argument("--num_landmarks", type=int, default=3)
     parser.add_argument('--num_agents', type=int,
                         default=2, help="number of players")
