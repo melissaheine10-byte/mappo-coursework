@@ -95,3 +95,5 @@ Baseline and shaped mean final one-to-one coverage were 0.084375 and 0.068750 la
 ## 2026-12-10 — Uniform reference and reproduction materials
 
 Ran the README random_reference.py command in the pinned CPU environment. All 320 episodes completed. Recorded the implementation, episode data, scientific interpretation and primary table/figure regeneration commands. The additional uniform reference is descriptive and uses separate action RNG streams from the layout generator.
+
+Clean-checkout audit passed at 2fcff1acd5d6fdc17f9c546a18f0716fcbbce547. Cloned the remote branch, reused the existing pinned environment, and ran all three README reproduction commands. All tracked CSVs matched byte-for-byte. Rasterizations of the archived and regenerated PDF at 120 dpi matched byte-for-byte. Packaged this source revision with its settings, results and SUBMISSION_REVISION.txt in supplementary/Simple_Spread_supplementary.zip and checked archive integrity. Use that revision in the private paper’s availability statement. The archive uses a provisional filename pending student identification.
