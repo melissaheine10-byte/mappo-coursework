@@ -181,3 +181,12 @@ python experiments/spread-shaping/random_reference.py
 ```
 
 The outputs under `experiments/spread-shaping/` include per-episode records, seed means, paired differences, paired-coverage.pdf and uniform-random.csv. The latter uses five independent action draws per layout across 64 layouts; each agent samples uniformly among its five actions at every step. The training scripts and logs record the exact flags and per-run timings. See [scientific interpretation](COURSEWORK_GUIDE.md) and [the matched protocol](EXPERIMENT_PLAN.md).
+
+For the fresh CPU installation audit, use Python 3.10.22 and run:
+```bash
+uv venv --python 3.10.22 ../spread-venv
+uv pip install --python ../spread-venv/bin/python -r requirements-coursework.txt --torch-backend cpu
+PYTHONPATH=. ../spread-venv/bin/python experiments/spread-shaping/compare.py
+PYTHONPATH=. ../spread-venv/bin/python experiments/spread-review/replay.py
+```
+The review replay records both decoding modes for each step. OpenAI Codex (GPT-6 series, OpenAI) assisted in proposing the intervention, coding, executing and checking the experiments, analysis and drafting. OpenAI's GitHub, Cloud Environment and Google Drive integrations supported repository management, logged execution and private draft delivery.
