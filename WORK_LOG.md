@@ -102,3 +102,7 @@ Clean-checkout audit passed at 2fcff1acd5d6fdc17f9c546a18f0716fcbbce547. Cloned 
 Installed the original pins in a new Python 3.10.22 environment and regenerated the primary outputs in a clean checkout of 2fcff1a. The CSV comparison passed. Ran experiments/spread-review/replay.py to score both decoding modes at all 25 steps. The 1,280 episodes compare the original ten actors on the original 64 layouts. Results are exploratory. No new training is represented by this replay.
 
 Independent replication: ran bash experiments/spread-review/train.sh for both arms at seeds 6–10, reusing the primary training settings. All ten jobs completed. In the newly installed environment, ran experiments/spread-review/compare.py, verifying 100 updates per checkpoint and scoring 640 episodes. Mean original/shaped final coverage was 0.10625/0.07500; paired difference -0.03125 (SD 0.05846). Overlaps increased by 0.172 on average in the new cohort. No coefficient sweep, bootstrapped truncation comparison, epoch sweep or longer training was run.
+
+## Submission documentation review
+
+Reviewed the README and coursework guide with `git grep` in the Linux workspace. Moved the README disclosure out of the public-facing text for separate submission and updated the remote-storage rationale to first person. No training jobs or changes to experimental results.

@@ -40,8 +40,6 @@ The 19 November 2026 setup check exited successfully after 25 of 25 environment 
 
 The first run establishes that training and checkpointing work. The Figure 1 reproduction requires a longer experiment with repeated seeds.
 
-OpenAI Codex assisted with literature screening. The GitHub connector in Codex was used to inspect upstream code during planning.
-
 ## New Update！！！We support SMAC V2 now～
 
 Chao Yu*, Akash Velu*, Eugene Vinitsky, Jiaxuan Gao, Yu Wang, Alexandre Bayen, and Yi Wu. 
@@ -189,4 +187,4 @@ uv pip install --python ../spread-venv/bin/python -r requirements-coursework.txt
 PYTHONPATH=. ../spread-venv/bin/python experiments/spread-shaping/compare.py
 PYTHONPATH=. ../spread-venv/bin/python experiments/spread-review/replay.py
 ```
-The review replay records both decoding modes for each step. OpenAI Codex (GPT-6 series, OpenAI) assisted in proposing the intervention, coding, executing and checking the experiments, analysis and drafting. OpenAI's GitHub, Cloud Environment and Google Drive integrations supported repository management, logged execution and private draft delivery.
+The review replay records both decoding modes for each step.
