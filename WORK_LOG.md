@@ -34,3 +34,7 @@ set -o pipefail
 Exit status 0. The runner selected CPU, completed one rollout and PPO update at 25/25 steps, and reported average episode reward `-159.88256931304932`, matching November. Wall time was 15.53 s. Fontconfig repeatedly printed `Fontconfig error: No writable cache directories` during startup. The console log is `../work/spread-smoke.log`.
 
 Verified TensorBoard event files, `logs/summary.json`, and nonempty `models/actor.pt` and `models/critic.pt` under `onpolicy/scripts/results/MPE/simple_spread/rmappo/spread-smoke/run1/`. This exercises environment stepping, the recurrent policy and critic update, local metric logging, and checkpoint writing. The session ended at the requested 25 steps.
+
+## Acknowledgment wording update
+
+Removed the README sentence describing the repository-inspection tool. Retained the literature-screening acknowledgment. Checked the text diff; no experiments were run and no results were changed.
