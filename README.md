@@ -1,3 +1,18 @@
+# Simple Spread | Training duration study
+
+[Study instructions and figures](experiments/duration/) |
+[Protocol](EXPERIMENT_PLAN.md) | [Run history](WORK_LOG.md) |
+[Original comparison](experiments/spread-shaping/) |
+[Replication](experiments/spread-review/)
+
+Does the effect of assignment-distance shaping on coordination change between
+20,000 and 500,000 training steps? This branch compares three rewards on five
+fresh matched seeds. The 20k studies below are separate preliminary evidence.
+
+OpenAI Codex (OpenAI, https://openai.com/codex/) assisted with literature
+screening, debugging, study design, implementation, training, evaluation and
+documentation. The paper is kept private during marking.
+
 # MAPPO
 
 ## Coursework setup check

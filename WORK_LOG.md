@@ -106,3 +106,15 @@ Independent replication: ran bash experiments/spread-review/train.sh for both ar
 ## Submission documentation review
 
 Reviewed the README and coursework guide with `git grep` in the Linux workspace. Moved the README disclosure out of the public-facing text for separate submission and updated the remote-storage rationale to first person. No training jobs or changes to experimental results.
+
+## Duration follow-up — setup and pilot
+
+Cloud Linux x86_64, two CPU quota, 8 GiB RAM. Installed Python 3.10.22 with
+uv and requirements-coursework.txt using --torch-backend cpu (2.2.2+cpu).
+Repeated experiments/spread-smoke/check.sh with adjusted paths and experiment
+name duration-smoke. A malformed Matplotlib cache path caused a temporary
+cache fallback. Reward matched -159.88256931304932. Set writable cache paths
+for subsequent work. Ran python experiments/duration/check.py with PYTHONPATH=.
+All three seed-101 trials matched uninterrupted weights and update histories
+after restart at 1000 of 2000 steps. See experiments/duration/pilot.log.
+Started bash experiments/duration/run.sh at protocol revision 12a4ba9.
