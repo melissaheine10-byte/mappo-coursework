@@ -118,3 +118,13 @@ for subsequent work. Ran python experiments/duration/check.py with PYTHONPATH=.
 All three seed-101 trials matched uninterrupted weights and update histories
 after restart at 1000 of 2000 steps. See experiments/duration/pilot.log.
 Started bash experiments/duration/run.sh at protocol revision 12a4ba9.
+
+## Duration completion
+
+All 15 jobs completed continuously despite a monitoring interruption.
+Summed training wall time 10,852.873 seconds, excluding evaluation.
+No AWS resources used. Each of 90 checkpoints yielded 256 distinct layouts.
+Cloned ef5c330 into a new checkout, reused the pinned environment and ran
+PYTHONPATH=. python experiments/duration/report.py. Git status was clean,
+including all CSV, PNG and PDF outputs. This repeats analysis from saved
+episodes, not training. The private report was revised outside Git.

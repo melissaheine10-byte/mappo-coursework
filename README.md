@@ -15,6 +15,16 @@ documentation. The paper is kept private during marking.
 
 # MAPPO
 
+## Duration results
+
+The assignment-minus-baseline coverage gap increased by 0.0039 landmarks
+between 20k and 500k (approximate paired 95% interval -0.0530 to 0.0608).
+The data give little evidence of a growing assignment advantage.
+[Paired contrasts](experiments/duration/analysis/contrasts.csv) |
+[All figures and tables](experiments/duration/analysis/)
+
+![Mean performance across the five training seeds](experiments/duration/analysis/learning.png)
+
 ## Coursework setup check
 
 This coursework starts from [the authors’ MAPPO repository](https://github.com/marlbenchmark/on-policy) at commit [`de66d7a4b23fac2513f56f96f73b3f5cb96695ac`](https://github.com/marlbenchmark/on-policy/commit/de66d7a4b23fac2513f56f96f73b3f5cb96695ac). The upstream code is provided under the [MIT licence](LICENSE).

@@ -59,3 +59,8 @@ the original budget. Keeping eight workers preserves the batch size. A 2M
 study would quadruple cost. A nearest-distance potential tests the contribution
 of one-to-one matching with the same coefficient, though magnitudes may differ.
 Use the [protocol](EXPERIMENT_PLAN.md) and retain the original results separately.
+
+The completed follow-up at ef5c330 supersedes pending status for the duration
+question. The five paired gap changes average +0.00390625; three are negative.
+Treat the similar coverage areas for both shaping arms as exploratory and avoid
+claims of equivalence or convergence. See experiments/duration/analysis/.
