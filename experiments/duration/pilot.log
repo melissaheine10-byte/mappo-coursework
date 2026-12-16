@@ -1,0 +1,60 @@
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu baseline 101 restart step 0
+0 steps 0.01 seconds since launch 407668 KiB parent RSS
+1000 steps 1.48 seconds since launch 433052 KiB parent RSS
+2000 steps 2.92 seconds since launch 434972 KiB parent RSS
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu baseline 101 restart step 0
+0 steps 0.01 seconds since launch 434972 KiB parent RSS
+1000 steps 1.56 seconds since launch 435100 KiB parent RSS
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu baseline 101 restart step 1000
+1000 steps 0.02 seconds since launch 435228 KiB parent RSS
+2000 steps 1.63 seconds since launch 435356 KiB parent RSS
+PASS baseline
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu assignment 101 restart step 0
+0 steps 0.01 seconds since launch 436124 KiB parent RSS
+1000 steps 1.56 seconds since launch 436124 KiB parent RSS
+2000 steps 3.02 seconds since launch 436124 KiB parent RSS
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu assignment 101 restart step 0
+0 steps 0.01 seconds since launch 436124 KiB parent RSS
+1000 steps 1.42 seconds since launch 436124 KiB parent RSS
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu assignment 101 restart step 1000
+1000 steps 0.02 seconds since launch 436124 KiB parent RSS
+2000 steps 1.43 seconds since launch 436124 KiB parent RSS
+PASS assignment
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu nearest 101 restart step 0
+0 steps 0.01 seconds since launch 436124 KiB parent RSS
+1000 steps 1.45 seconds since launch 436124 KiB parent RSS
+2000 steps 2.95 seconds since launch 436124 KiB parent RSS
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu nearest 101 restart step 0
+0 steps 0.01 seconds since launch 436124 KiB parent RSS
+1000 steps 1.33 seconds since launch 436124 KiB parent RSS
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu nearest 101 restart step 1000
+1000 steps 0.02 seconds since launch 436124 KiB parent RSS
+2000 steps 1.39 seconds since launch 436124 KiB parent RSS
+PASS nearest

@@ -36,4 +36,5 @@ def MPEEnv(args, matching_shaping=False):
 
     if matching_shaping:
         env.gamma = args.gamma
+        env.mode = getattr(args, "potential_mode", "assignment")
     return env

@@ -14,3 +14,24 @@ The main comparison still awaits implementation and correctness checks. Keep the
 
 ## Fresh training-seed replication following review
 Use previously uninspected training seeds 6–10 for both conditions, at 20,000 steps each. Keep coefficient, optimizer, horizon, batch and primary greedy evaluation unchanged. Use the same 64 layouts to isolate training-seed variation. Report the fresh cohort separately with all five paired differences, mean, sample SD and approximate paired t interval. Layout generalization is conditional on the original test set. This replication was requested after reviewing the original result.
+
+## Duration study — follow-up to the two 20k cohorts
+
+Freeze before main training. Use fresh seeds 11–15 with original, assignment
+and nearest-distance rewards for 500,000 steps each, no tuning. Evaluate the
+same greedy actors at 0, 20k, 50k, 100k, 250k and 500k on original rewards
+and layouts 92001–92256. Preserve the earlier hyperparameters and 25-step
+episodes. The simpler potential is minus the sum over landmarks of their
+nearest-agent distance. Both shaping arms use weight one and zero terminal
+potential. Seed 101 is reserved for implementation and timing checks.
+
+Primary question: does the coverage advantage of assignment shaping grow
+from 20k to 500k? For each seed subtract the 20k assignment-minus-control
+gap from the 500k gap. Predict a positive change. Report the separate final
+gap too: a narrowing deficit need not be an advantage. Use paired seed means,
+sample SD and approximate two-sided 95% t intervals (4 df). Layouts are fixed
+repeated observations. Report all seeds. Secondary comparisons include
+assignment minus nearest, original return, distance, overlaps and normalized
+trapezoidal area under the coverage curve. Intermediate points are descriptive.
+Show layouts 92001–92003 for seed 11 at 500k regardless of outcome.
+Interrupted jobs resume at a saved update boundary. Never drop failed pairs.

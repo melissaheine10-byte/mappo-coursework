@@ -1,0 +1,5 @@
+.lock
+resume.pt
+*.tmp
+runs/*/*/trained
+!*.csv

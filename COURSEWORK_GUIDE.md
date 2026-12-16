@@ -51,3 +51,11 @@ At execution each agent receives 18 numbers: its own velocity and position, rela
 On the same 64 layouts, five uniformly random action draws per layout averaged −221.46 return and 0.0344 final coverage, compared with −195.46 and 0.0844 for trained baseline policies. These draws describe random action variability. The independent units in the shaping comparison are the five paired training seeds. Baseline and shaped policies covered 27 and 22 landmarks in total across 320 final layouts per condition, respectively. Their difference of five counts was smaller than the nine-count drop for seed 4 alone. Two seeds favoured shaping, two favoured baseline and one tied. Coverage was sparse, and the mean paired difference (−0.0156, seed SD 0.0757) provides little basis for predicting a consistent advantage. Matching distance also increased on average, while pair overlaps decreased. Several movement patterns could produce fewer overlaps; these aggregates cannot identify a cause. The uniform reference is an additional descriptive comparison conducted after the primary analysis.
 
 For the paper’s availability and experimental design sections, cite the audited revision recorded in the supplementary ZIP, the exact training and evaluation commands, and the pinned Python 3.10.22 / PyTorch 2.2.2+cpu environment. Training used a Debian 13 Xeon Platinum 8370C host with a two-core quota, eight rollout environments and one training thread. The seven individually timed training jobs took 46–62 seconds each; the first three controls have throughput logs rather than separate process wall times.
+
+## Duration follow-up (brief §§4, 7–9, 12)
+
+Low occupancy in both 20k cohorts motivates a fixed 500k endpoint, 25 times
+the original budget. Keeping eight workers preserves the batch size. A 2M
+study would quadruple cost. A nearest-distance potential tests the contribution
+of one-to-one matching with the same coefficient, though magnitudes may differ.
+Use the [protocol](EXPERIMENT_PLAN.md) and retain the original results separately.

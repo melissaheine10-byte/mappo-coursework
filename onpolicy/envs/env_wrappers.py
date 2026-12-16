@@ -152,6 +152,16 @@ def worker(remote, parent_remote, env_fn_wrapper):
                     ob = env.reset()
 
             remote.send((ob, reward, done, info))
+        elif cmd == 'spread_snapshot':
+            assert env.current_step == 0
+            remote.send(([e.state.p_pos for e in env.world.entities], np.random.get_state()))
+        elif cmd == 'spread_restore':
+            positions, rng = data
+            env.reset()
+            for entity, pos in zip(env.world.entities, positions):
+                entity.state.p_pos = pos
+            np.random.set_state(rng)
+            remote.send(True)
         elif cmd == 'reset':
             ob = env.reset()
             remote.send((ob))
