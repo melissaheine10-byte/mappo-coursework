@@ -1,0 +1,60 @@
+Wed Dec 16 22:50:58 UTC 2026
+obs_space:  [Box(18,), Box(18,), Box(18,)]
+share_obs_space:  [Box(54,), Box(54,), Box(54,)]
+act_space:  [Discrete(5), Discrete(5), Discrete(5)]
+Linux-6.18.64-x86_64-with-glibc2.41 2.2.2+cpu assignment 14 restart step 0
+0 steps 0.01 seconds since launch 292432 KiB parent RSS
+10000 steps 14.9 seconds since launch 320056 KiB parent RSS
+20000 steps 31.06 seconds since launch 320056 KiB parent RSS
+30000 steps 48.11 seconds since launch 320056 KiB parent RSS
+40000 steps 65.77 seconds since launch 320056 KiB parent RSS
+50000 steps 84.54 seconds since launch 320056 KiB parent RSS
+60000 steps 100.88 seconds since launch 320056 KiB parent RSS
+70000 steps 115.45 seconds since launch 320056 KiB parent RSS
+80000 steps 129.41 seconds since launch 320056 KiB parent RSS
+90000 steps 144.14 seconds since launch 320056 KiB parent RSS
+100000 steps 158.57 seconds since launch 320056 KiB parent RSS
+110000 steps 171.88 seconds since launch 320056 KiB parent RSS
+120000 steps 185.55 seconds since launch 320056 KiB parent RSS
+130000 steps 200.09 seconds since launch 320056 KiB parent RSS
+140000 steps 214.27 seconds since launch 320056 KiB parent RSS
+150000 steps 228.31 seconds since launch 320056 KiB parent RSS
+160000 steps 245.02 seconds since launch 320056 KiB parent RSS
+170000 steps 262.05 seconds since launch 320056 KiB parent RSS
+180000 steps 278.53 seconds since launch 320056 KiB parent RSS
+190000 steps 293.98 seconds since launch 320056 KiB parent RSS
+200000 steps 310.13 seconds since launch 320056 KiB parent RSS
+210000 steps 324.68 seconds since launch 320056 KiB parent RSS
+220000 steps 339.61 seconds since launch 320056 KiB parent RSS
+230000 steps 354.49 seconds since launch 320056 KiB parent RSS
+240000 steps 368.16 seconds since launch 320056 KiB parent RSS
+250000 steps 381.55 seconds since launch 320056 KiB parent RSS
+260000 steps 395.25 seconds since launch 320056 KiB parent RSS
+270000 steps 409.0 seconds since launch 320056 KiB parent RSS
+280000 steps 422.3 seconds since launch 320056 KiB parent RSS
+290000 steps 435.27 seconds since launch 320056 KiB parent RSS
+300000 steps 449.59 seconds since launch 320056 KiB parent RSS
+310000 steps 464.74 seconds since launch 320056 KiB parent RSS
+320000 steps 479.67 seconds since launch 320056 KiB parent RSS
+330000 steps 497.53 seconds since launch 320056 KiB parent RSS
+340000 steps 517.54 seconds since launch 320056 KiB parent RSS
+350000 steps 536.28 seconds since launch 320056 KiB parent RSS
+360000 steps 552.73 seconds since launch 320056 KiB parent RSS
+370000 steps 567.38 seconds since launch 320056 KiB parent RSS
+380000 steps 581.62 seconds since launch 320056 KiB parent RSS
+390000 steps 596.33 seconds since launch 320056 KiB parent RSS
+400000 steps 612.03 seconds since launch 320056 KiB parent RSS
+410000 steps 626.93 seconds since launch 320056 KiB parent RSS
+420000 steps 642.15 seconds since launch 320056 KiB parent RSS
+430000 steps 658.19 seconds since launch 320056 KiB parent RSS
+440000 steps 673.39 seconds since launch 320056 KiB parent RSS
+450000 steps 688.98 seconds since launch 320056 KiB parent RSS
+460000 steps 705.59 seconds since launch 320056 KiB parent RSS
+470000 steps 720.91 seconds since launch 320056 KiB parent RSS
+480000 steps 734.72 seconds since launch 320056 KiB parent RSS
+490000 steps 748.35 seconds since launch 320056 KiB parent RSS
+500000 steps 762.49 seconds since launch 320056 KiB parent RSS
+
+real	12m50.682s
+user	16m14.664s
+sys	0m30.465s
