@@ -1,3 +1,29 @@
+# Simple Spread coursework
+
+[Open the coursework branch and reproduction instructions](https://github.com/melissaheine10-byte/mappo-coursework/tree/experiments/training-duration#reproduce-the-duration-study) · [View the results](https://github.com/melissaheine10-byte/mappo-coursework/tree/experiments/training-duration/experiments/duration/analysis)
+
+## Reproduce the duration study
+
+On Linux with Bash, Git and [uv](https://docs.astral.sh/uv/getting-started/installation/), run these commands from a fresh directory. A CPU is sufficient. If already at the root of the study branch, skip the first two lines.
+
+```bash
+git clone --branch experiments/training-duration --single-branch https://github.com/melissaheine10-byte/mappo-coursework.git mappo-duration
+cd mappo-duration
+uv venv --python 3.10.22 ../duration-env
+uv pip install --python ../duration-env/bin/python -r requirements-coursework.txt --torch-backend cpu
+source ../duration-env/bin/activate
+export OPENBLAS_NUM_THREADS=1 PYTHONPATH=.
+python experiments/duration/report.py
+```
+
+This rebuilds four figures and the summary tables from 23,040 saved evaluation episodes without training. In `experiments/duration/analysis/contrasts.csv`, look for `assignment minus baseline change`. The expected mean is **0.00390625 landmarks** (approximate 95% interval −0.0530 to 0.0608). This measures how the assignment advantage changed from 20k to 500k steps.
+
+[Full training and checkpoint instructions](https://github.com/melissaheine10-byte/mappo-coursework/blob/experiments/training-duration/experiments/duration/README.md#repeat-training)
+
+The main branch contains the original implementation. Its documentation follows below.
+
+---
+
 # MAPPO
 
 ## New Update！！！We support SMAC V2 now～
