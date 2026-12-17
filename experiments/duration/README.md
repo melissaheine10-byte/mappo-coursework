@@ -19,16 +19,19 @@ export OPENBLAS_NUM_THREADS=1 PYTHONPATH=.
 python experiments/duration/report.py
 ```
 
-To repeat training in a **separate checkout**, move any archived runs aside
-first. Keep all files in your original checkout for comparison.
+## Repeat training
+
+Use a separate fresh clone and the activated environment above. Run the following once from its root. The first command preserves the supplied runs inside this copy. The check uses development seed 101. The launcher trains seeds 11–15 under three rewards and evaluates six checkpoints per run.
 
 ```bash
-test ! -d experiments/duration/runs || mv experiments/duration/runs ../archived-duration-runs
-python experiments/duration/check.py
+mv -T experiments/duration/runs experiments/duration/archived-runs &&
+python experiments/duration/check.py &&
 bash experiments/duration/run.sh
 ```
 
-The launcher takes an exclusive lock. Repeat the last command after interruption.
+If interrupted during training, rerun only `bash experiments/duration/run.sh`. The original 15 training processes took about three hours in total on a two-core CPU allocation, plus evaluation. New runs can vary across machines.
+
+The launcher takes an exclusive lock.
 Local resume files save optimizer, critic normalization, recurrent masks,
 generator states and reset positions at least every 10k steps. Use only trusted
 local resumes. Portable numbered files contain actor and critic weights alone.

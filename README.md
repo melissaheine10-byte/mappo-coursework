@@ -9,6 +9,26 @@ Does the effect of assignment-distance shaping on coordination change between
 20,000 and 500,000 training steps? This branch compares three rewards on five
 fresh matched seeds. The 20k studies below are separate preliminary evidence.
 
+## Reproduce the duration study
+
+On Linux with Bash, Git and [uv](https://docs.astral.sh/uv/getting-started/installation/), run these commands from a fresh directory. A CPU is sufficient. If already at the root of the study branch, skip the first two lines.
+
+```bash
+git clone --branch experiments/training-duration --single-branch https://github.com/melissaheine10-byte/mappo-coursework.git mappo-duration
+cd mappo-duration
+uv venv --python 3.10.22 ../duration-env
+uv pip install --python ../duration-env/bin/python -r requirements-coursework.txt --torch-backend cpu
+source ../duration-env/bin/activate
+export OPENBLAS_NUM_THREADS=1 PYTHONPATH=.
+python experiments/duration/report.py
+```
+
+This rebuilds four figures and the summary tables from 23,040 saved evaluation episodes without training. In `experiments/duration/analysis/contrasts.csv`, look for `assignment minus baseline change`. The expected mean is **0.00390625 landmarks** (approximate 95% interval −0.0530 to 0.0608). This measures how the assignment advantage changed from 20k to 500k steps.
+
+[Repeat training or evaluate saved checkpoints](experiments/duration/README.md#repeat-training) · [View plots and CSVs](experiments/duration/analysis/)
+
+The setup check and upstream installation notes below are historical background. The commands above cover the duration study.
+
 OpenAI Codex (OpenAI, https://openai.com/codex/) assisted with literature
 screening, debugging, study design, implementation, training, evaluation and
 documentation. The paper is kept private during marking.

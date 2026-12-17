@@ -128,3 +128,9 @@ Cloned ef5c330 into a new checkout, reused the pinned environment and ran
 PYTHONPATH=. python experiments/duration/report.py. Git status was clean,
 including all CSV, PNG and PDF outputs. This repeats analysis from saved
 episodes, not training. The private report was revised outside Git.
+
+## README verification
+
+Added reproduction commands to both landing pages. On Linux CPU in the existing
+pinned environment, ran PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python experiments/duration/report.py.
+Git showed no changes to analysis files. No retraining was performed.
